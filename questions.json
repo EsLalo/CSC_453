@@ -1,11 +1,7 @@
 [
     
-    { "questions": "What is the capital of France?",
-    "answers": [
-        "Berlin",
-        "Madrid",
-        "Paris",
-        "Rome"
-    ]
+    { "question": "What should an Entity be ?",
+        "freewrite": true,
+        "answer": "many instances, multiple attributes, tring to model"
 }
 ]
